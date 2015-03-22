@@ -8,3 +8,5 @@ Chapter 5, Section 4 in Computer Organization and Design, David A. Patterson and
 [See Chapter 6](http://infocenter.arm.com/help/topic/com.arm.doc.ddi0301h/DDI0301H_arm1176jzfs_r0p7_trm.pdf)
 
 [MMU wikipedia](https://en.wikipedia.org/wiki/Memory_management_unit)
+
+[Stack Overflow on Translation Table](http://stackoverflow.com/questions/14460752/linux-kernel-arm-translation-table-base-ttb0-and-ttb1)
