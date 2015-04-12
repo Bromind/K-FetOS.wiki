@@ -9,3 +9,8 @@
   * A real device is too complicated.
   * Virtual filesystem in RAM.
 * Syscalls
+  * Exit
+  * Fork
+  * Exec
+  * Sbrk
+  * Read/Write
